@@ -4,7 +4,7 @@ A beginner-level task for practicing managing tasks in AutoCode and running unit
 
 Estimated time to complete the task: 30 minutes.
 
-The task requires .NET 6 SDK installed.
+The task requires .NET 8 SDK installed.
 
 
 ## Task Description
@@ -45,7 +45,7 @@ Make sure there are no compiler issues (warnings or errors).
 
 ![Error List](images/error-list.png)
 
-7. Open [Test Explorer](https://docs.microsoft.com/ru-ru/visualstudio/test/run-unit-tests-with-test-explorer). 
+7. Open [Test Explorer](https://docs.microsoft.com/ru-ru/visualstudio/test/run-unit-tests-with-test-explorer).
     * Click on the menu item - _Tests\Test Explorer_.
     * Or use the default keyboard shortcut - _Ctrl+E, T_.
 
